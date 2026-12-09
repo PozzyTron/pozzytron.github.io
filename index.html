@@ -1,116 +1,53 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-key="fav_title">PozzyTron</title>
-  <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pozzytron.com is down temporarily</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      box-sizing: border-box;
+      background: #05060a;
+      color: #e8f1ff;
+      font-family: "Orbitron", "Segoe UI", sans-serif;
+      text-align: center;
+    }
+    main {
+      max-width: 760px;
+    }
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(1.5rem, 5vw, 2.6rem);
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: 0.04em;
+    }
+    p {
+      margin: 0;
+      font-size: clamp(0.95rem, 2.5vw, 1.2rem);
+      font-weight: 500;
+      color: #8fa3bf;
+      letter-spacing: 0.03em;
+    }
+  </style>
 </head>
 <body>
-
-  <!-- Yükleme Ekranı (Preloader) -->
-  <div id="loader">
-    <div class="spinner"></div>
-    <p data-key="loader">YÜKLENİYOR...</p>
-  </div>
-
-  <!-- Header / Cover Section -->
-  <header class="cover">
-  </header>
-
-  <!-- Company Description -->
-  <section class="section about">
-    <div class="container">
-      <h2 class="section-title" data-key="about_title">HAKKIMIZDA</h2>
-      <p data-key="about_text">Hayal etmek, hiç bu kadar gerçekçi olmamıştı. PozzyTron olarak her gün kendimizi daha ileriye taşıyor ve sizlere daha keyifli bir deneyim sunmak için çabalıyoruz. Windows, iOS ve Android platformları için oyunlar ve uygulamalar geliştiriyoruz.</p>
-    </div>
-  </section>
-
-  <!-- Projeler Bölümü -->
-  <section class="section projects">
-    <div class="container">
-      <h2 class="section-title" data-key="projects_title">PROJELERİMİZ</h2>
-
-      <div class="project-card">
-        <!-- Video Bölümü -->
-        <div class="project-video">
-          <iframe width="560" height="315" src="https://www.youtube.com/embed/RKN8dkt0n4E?si=FkeovWoNR1bqULzd"
-          title="YouTube video player"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen>
-        </iframe>
-      </div>
-
-      <!-- İçerik Bölümü -->
-      <div class="project-content">
-        <div class="text-group">
-          <h3>AXIS VOID</h3>
-          <p data-key="axis_desc">Yer çekimini kontrol et, cisimlerin içinden geç, zıpla, düş, sallan ve bulmacaları çöz! Bu platformer bir başka, detaylar mağaza sayfasında...</p>
-          <p data-key="axis_warning" style="color: #ffcc00; font-style: italic; font-size: 0.9em; margin-top: 10px;">⚠️ Not: Axis Void şu anda yayından kaldırılmıştır. Sadece portfolyo ve demo amacıyla sergilenmektedir.</p>
-        </div>
-      </div>
-      </div>
-    </div>
-  </section>
-
-<!-- Footer -->
-<footer>
-  <div class="footer-socials">
-    <a href="https://www.linkedin.com/in/pozzytron/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-      <img src="linkedicon.png" alt="LinkedIn">
-    </a>
-    <a href="https://pozzytron.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io">
-      <img src="itchicon.png" alt="itch.io">
-    </a>
-  </div>
-  <p>© 2026 by PozzyTron</p>
-</footer>
-
-<script>
-const translations = {
-  tr: {
-    fav_title: "Ana Sayfa | PozzyTron",
-    loader: "YÜKLENİYOR...",
-    about_title: "HAKKINDA",
-    about_text: "Hayal etmek hiç bu kadar gerçekçi olmamıştı. PozzyTron, daha keyifli deneyimler sunmak için her gün sınırlarını ileri taşıyor; Windows, iOS ve Android için oyunlar ve uygulamalar geliştiriyor.",
-    projects_title: "OYUNLAR",
-    axis_desc: "Yer çekimini kontrol et, cisimlerin içinden geç, zıpla, düş, sallan ve bulmacaları çöz! Bu platformer bir başka, detaylar mağaza sayfasında...",
-    axis_warning: "⚠️ Not: Axis Void şu anda yayından kaldırılmıştır. Sadece portfolyo ve demo amacıyla sergilenmektedir.",
-    privacy_policy: "Gizlilik Politikası",
-    vein_bloom_desc: "Bir macera oyunu. Detaylar için itch.io sayfasını ziyaret edin.",
-    solar_chase_desc: "Detaylar için itch.io sayfasını ziyaret edin.",
-    collab_cycle_desc: "It's (like) a magic! Detaylar için itch.io sayfasını ziyaret edin.",
-    ote_desc: "Mobil bir aksiyon platformer. Detaylar için itch.io sayfasını ziyaret edin."
-  },
-  en: {
-    fav_title: "Home | PozzyTron",
-    loader: "LOADING...",
-    about_title: "ABOUT",
-    about_text: "Imagination has never been so realistic. PozzyTron pushes its boundaries every day to create more enjoyable experiences, developing games and applications for Windows, iOS, and Android.",
-    projects_title: "GAMES",
-    axis_desc: "Control gravity, phase through objects, jump, fall, swing and solve puzzles! This platformer is something else — check the store page for details...",
-    axis_warning: "⚠️ Note: Axis Void is currently unpublished. It remains here strictly for portfolio and demonstration purposes.",
-    privacy_policy: "Privacy Policy",
-    vein_bloom_desc: "Feed an alien tree with the elements that appear around you! But be careful—you don’t know yet what will come out of them. Experiment to find out, ward off the leeches that harm your tree, and once you’ve completed your mission, pass on your knowledge to the next generation.",
-    solar_chase_desc: "The blazing fire is coming right behind you! Keep your distance, avoid incoming meteors, pick up power-ups and coins. Then compete yourself to break your high score!",
-    collab_cycle_desc: "During the day, you can gather resources at your leisure, but don’t think you’re safe... Team up with your friends and rid your charming village of the invading creatures. Magical powers you can’t even imagine are waiting for you!",
-    ote_desc: "In the depths of an imaginary future, there are several groups of people that doing dirty things around the World. But, there are also some people wants to change this corrupt order to make this World a better place."
-  }
-};
-
-const lang = navigator.language.startsWith("tr") ? "tr" : "en";
-document.querySelectorAll("[data-key]").forEach(el => {
-  const key = el.getAttribute("data-key");
-  if (translations[lang][key]) el.textContent = translations[lang][key];
-});
-
-window.addEventListener("load", function () {
-  document.getElementById("loader").classList.add("loader-hidden");
-});
-</script>
-
+  <main>
+    <h1>Sorry, pozzytron.com is temporarily down.</h1>
+    <p>We'll be back soon.</p>
+  </main>
 </body>
 </html>
